@@ -1,4 +1,4 @@
-﻿# Personal context ledger (updated 2026-12-06 14:34 IST)
+# Personal context ledger (updated 2026-12-06 14:36 IST)
 Background context about me and my projects, from my personal Claude account.
 Use it as context; my instructions in the current chat take priority.
 
@@ -91,4 +91,3 @@ Direction: personal → org only. Never write org or client data here.
 
 ## Recent sessions
 <!-- - [YYYY-MM-DD](sessions/YYYY-MM-DD.md) — one-line summary -->
-
