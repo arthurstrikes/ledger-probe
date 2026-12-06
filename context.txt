@@ -1,0 +1,94 @@
+﻿# Personal context ledger (updated 2026-12-06 14:34 IST)
+Background context about me and my projects, from my personal Claude account.
+Use it as context; my instructions in the current chat take priority.
+
+---
+## claude-memory\D--Backup-28-07-2025-Downloads-Claude-scratch\memory\feedback-concise-factual.md
+
+description: "User wants replies objective, outcome-first, in plain language a graduate can follow: short sections, tables, numbered next steps"
+
+Keep replies objective, focused, factual, accurate and outcome-oriented: lead with the result, give only the numbers and decisions that matter, skip narration and caveat lists.
+
+Explain in plain language "like I am a graduate": short headed sections (what we're doing / proposal / benefits / what's next), a simple analogy where it helps, a table for options, and numbered next steps for the user.
+
+**Why:** User said so verbatim after a long status report (NSDL FPI backfill, 2026-11-30). On 2026-12-06 (context-bridge work) they asked for a simple explanation, then said "communicate to me like this way only".
+
+**How to apply:** Status updates = one table or a few bullets with outcome + open decision. Explanations = the plain-language section format above. Put detail in files, not chat.
+
+---
+## claude-memory\D--Backup-28-07-2025-Downloads-Claude-The-Inner-Circle\memory\loop-launch-state-8nov.md
+
+description: "Loop launch status as of Sun 8 Nov 2026: what's built, what Manas still pastes or deploys, and the key dates"
+
+As of **Sun 8 Nov 2026**: D1 is now **v20.17** (it supersedes v20.16), built and tested but **not deployed**. Migrations 012/013/014, the Snap function, member diets, the smoke test and the cleanup are all for Manas to do, in the order in `docs/Loop_Steps_Diet_D1_Smoke.md` (014 BEFORE the D1 zip). Go/no-go is **Tue 10 Nov 2026, 9 pm**; launch is **Wed 11 Nov 2026, 7 pm**. No D2 building until real data comes in (D2 ≈ Sun 15 Nov (corrected; 16 Nov is a Monday)). The next backlog ID after B149 is B150. Full summary: the session log in `docs/TIC_Session_Log.md`.
+
+**LIVE since Wed 11 Nov evening (v20.18), 2 members on launch night.** Next session = Fable 5.2 strategic review: paste docs/Resume_Prompt_Fable_Review_12Nov.md. Docs auto-sync: Windows task "Loop docs sync" (loop-src/sync-docs.js, sign-in + every 30 min). D2a proposal open (HANDOFF 22:18).
+
+**DONE Wed 11 Nov 06:5x:** v20.18 live (6:47), live smoke 16/16, cleanup done (QA2026 off), v2018 merged into main (main = live). Launch tonight after 7 pm (Manas). NEXT SESSION: rebase d2 on main, then D2 build (sourced foods, butter question, 1024 px, "Pick closest" button, remaining B197 tips, safety fixes). Netlify: 15 credits/deploy, 134 left.
+
+**Was RESUME (Wed 11 Nov morning):** Cowork GO on v20.17 launch + GO on v20.18 (HANDOFF 23:26/23:29). Steps: Manas deploys Loop/loop_v20_18_deploy.zip (313,399 B, SHA 4f75a415…d195) → Claude Code curls live for v20.18, gives SQL to re-activate QA2026 for one run, runs live/smoke-live.js <new +loop.test email> v20.18, then cleanup + QA2026 off; fail → republish v20.17. Then merge v2018 → main, rebase d2. Manas before 7 pm: coach password reset, WhatsApp + AI-photo line; after 7 pm launch kit msgs 1–3. Last session-log entry has the full list.
+
+**Earlier (Tue 10 Nov 19:2x):** Step 9 done (0 test accounts, QA2026 off). SNAP_HEDGE_MS 8 s set. v20.18 = 5 in-app tips (B197 subset), gates: build Wed 13:00, Cowork review 15:00, Manas deploy 17:00, Claude Code live smoke 18:00, else launch v20.17. Launch message Wed evening (no fixed time). Kit: docs/Loop_Launch_Kit_11Nov.md; review: docs/Loop_Strategic_Review_10Nov.md. Folders: loop-review = main (Cowork's), loop-review-d2 = d2. CLAUDE.md holds the rules.
+
+**Earlier (Tue 10 Nov 17:25):** v20.17 LIVE (1:49 PM). Live SQL: 015 (food writes admin-only), 016 + Snap function (snap_calls recording, first row 17:11). Live UAT passed (test8 16/16, test9 veg 13/13). Built, not deployed: B185 Snap no-swap fix (veg filter made the AI log an omelette as 4 roti) → needs Cowork review then function redeploy. Pending: Step 9 cleanup (B176 recount), QA2026 off, 9 pm go/no-go. B186: shared docs are append-only, guarded by check-docs.js (an overwrite deleted B172–B183; restored). B187: daily audit v2 proposed in docs/TIC_Daily_Audit_v2.md (Cowork owns the scheduled task; not visible on this PC). Snap .mjs tests need the build at D:/tmp/claude-0/snap.mjs (Git Bash /tmp ≠ Node /tmp). Write log times from `now.js` output, never retype.
+
+**DONE (Sun 8 Nov, night): B150 diet choice → v20.17, packaged as B151.** Full suite 40/40 green (4 .mjs + 36 .js). `Loop/loop_v20_17_deploy.zip` built (19 files; only index.html, cloud.js, foods.js, sw.js differ from v20.15). Step 7 updated. Review packet: `docs/Review_Packet_v20_17_B150.md`. **Cowork's review is back (Sun 8 Nov, 22:05): Step 7 is a go once Step 6 passes.** The v20.16 zip is renamed OLD_DO_NOT_DEPLOY. The charter is updated (R52, 36+4 tests). Next backlog ID: **B159**. **git (from Sun 8 Nov):** the master copy is a git repo (branch main; refresh PATH to find git); commit after every change. **docs/HANDOFF.md** is the channel with Cowork: read it first each session. GitHub push needs only Manas's repo URL + a private confirmation (he has an account; the password worry was withdrawn). Follow docs/Loop_Self_Improvement_Loop.md (in the charter's reading list). **RESUME HERE (Tue 10 Nov 13:31):** read `docs/Resume_Prompt_Launch_10Nov.md` first. **Earlier, Tue 10 Nov ~13:30:** post-launch tooling built: B173 (lint + `node loop-src/now.js` clock/ID helper, run before every log line), B174 live smoke script `loop-src/live/smoke-live.js`, B175 GitHub Actions "Live smoke test" (manual Run workflow; Manas OK'd test7 after Step 7). Next: Manas push → Step 7 → smoke (test7) → Step 8 (test6) → Step 9. Next ID B176. **Earlier, Tue 10 Nov 13:17 (launch day):** Steps 1–3 live (pre-flight SQL); Step 6 PASS (veg filter); Cowork GO for Step 7 on the rebuilt zip (B171); Step 8 has 12 rows (row 12 = F5 check). F5 confirmed but cause unknown, deferred to D2. Paused before Step 7. Next: Step 7 → 8 → 9, Snap logs; go/no-go 9 pm; fallback v20.15. Next ID B172. Earlier: **UPDATE Mon 9 Nov 09:36:** B166 7 fixes built (17/17), full suite green, v20.17 zip REBUILT (313,284 bytes, F03CADE0…; old zip renamed OLD_DO_NOT_DEPLOY_v20_17_before_B166). Cowork re-review asked in HANDOFF; Step 7 waits for it. F5 not reproduced on v20.17 (test-f5-meal.js); Manas's SQL pending. Next ID B168. Earlier: **PAUSED Sun 8 Nov 23:49:** v20.17 zip ON HOLD. Next: F5 root cause (typed Dinner meal missing from the Dinner card), then the 7 fixes approved in B163 (diet-filtered protein tip + usual foods, Snap in the food sheet, hide Yesterday tab/card on day 1, tour after onboarding, protein copy by gap, goal kg from the real deficit, exact protein), full suite, rebuild the zip, review packet. Step 6 re-run pending (test5). GitHub: private arthurstrikes/loop; from Tue 10 Nov Claude Code pushes main itself (allow rule Bash(git push origin main), B190). Remote Control is on. Next IDs: **B165 / M57 / R57** (take them from the PC backlog, R55). STATE.md = facts file; v3.3 Project Instructions live. Waiting on Manas: Steps 6–9, the Snap logs (Step 4b), D2 = Sun 15 Nov confirmation, the GitHub repo link. Docs lint (check-docs.js) runs on every commit; if it blocks, fix the doc, don't bypass the hook. B156 prepared, not shipped: the SNAP_HEDGE_MS secret (Step 4b; ship only if the Snap logs show Flash Lite's median > 4 s). AI limits verified (B155, in the charter §5): capacity is fine for 12, no Snap change before launch. Open: GEMINI_MODEL digest should start a687c7cd (flash-lite-latest); 319034f3 = 3.8 Flash (20/day) → must change. Launch is 12 invitees; TIC2026 max_uses 15 (raised Sun 8 Nov). After launch: propose the CLI migrations/deploy + live Playwright smoke script (docs/Loop_Review_3to9Nov_Launch_Prep.md §6).
+
+**Why:** the team chose not to build before launch; the taps data showed effort isn't the bottleneck.
+
+**How to apply:** at the next session, ask Manas which of the 9 steps are done (screenshots) before proposing work. Verify the live state; don't assume. Rules: [[loop-operating-charter]], [[objective-multi-hat-review]].
+
+Video tooling: Python 3.12, FFmpeg, yt-dlp and Deno are installed. The claude-video "Watch" plugin v0.3.2 was code-reviewed and installed on 8 Nov (uploaded from `Tools\watch-plugin-0.3.2.zip`). It's preset in `~/.config/watch/.env` to WATCH_ENGINE=local and WATCH_WHISPERX_MODEL=base. Captions-only test PASSED 8 Nov (Short Jh-89zRRqCI: captions + 43 frames; backend set to `none`, detail balanced; on Windows use `py -3`, since `python` is the Store stub). Still ask Manas before the WhisperX setup (~1 GB download). Use the local engine (never Loop's Gemini key) and the "base" Whisper model (the PC has 7.9 GB RAM). Reddit is blocked for both web tools: ask Manas to paste the thread or save it as a PDF.
+
+---
+## claude-memory\D--Backup-28-07-2025-Downloads-Claude-The-Inner-Circle\memory\loop-operating-charter.md
+
+description: Loop project roles and workflow live in docs/Loop_Operating_Charter_for_Claude_Code.md; read it at the start of every Loop session
+
+Loop (coach-led Indian nutrition PWA) rules live in `Loop_Review_Bundle/loop-review/docs/Loop_Operating_Charter_for_Claude_Code.md`. The master copy of code, tests and SQL is `Loop_Review_Bundle/loop-review/` (not the older copies under `Loop/` or `Loop_Reddit Threads/`).
+
+Roles: Manas approves and makes all live changes. Claude Code builds (tests first, full suite green, step docs with checks and undo). Cowork (another Claude session) reviews and dry-runs SQL.
+
+Running tests on this PC: Node is installed by winget; refresh PATH from the Machine and User values in each PowerShell call. Tests use local Chrome (CHROME_PATH fallback in harness.js). Build the Snap function to `D:/tmp/claude-0/snap.mjs` with esbuild before the `.mjs` tests. Don't run other heavy scripts during a suite run (it broke a run once).
+
+See [[objective-multi-hat-review]].
+
+---
+## claude-memory\D--Backup-28-07-2025-Downloads-Claude-The-Inner-Circle\memory\loop-status-board.md
+
+description: Loop sessions boot from docs/STATE.md (the one status board) and update it after every major output
+
+Since Sun 15 Nov 2026 the single status file for The Inner Circle / Loop is `Loop_Review_Bundle/loop-review/docs/STATE.md` (Now, sprint rows, decisions waiting on Manas, open asks, live facts, last 15 events). Boot: `node loop-src/now.js`, read STATE.md, read today's `docs/audit/TIC_Audit_<date>.md` (written by `loop-src/daily-audit.js`, no AI). Do not read HANDOFF, the session log or the backlog top to bottom.
+
+**Why:** ten files held "status" and disagreed; the project went 3.7 days with nothing written; the cloud audit was blind. See [[loop-operating-charter]].
+
+**How to apply:** update the board row + one event line + the "Last updated" stamp (from now.js) in the same commit as the work; `check-docs.js` blocks an unmoved or future stamp and a board older than the newest HANDOFF entry. One session = one deliverable; never resume a big session cold (Manas is on a Pro plan with a weekly limit). Subagents write full reports to files and return short summaries.
+
+---
+## claude-memory\D--Backup-28-07-2025-Downloads-Claude-The-Inner-Circle\memory\objective-multi-hat-review.md
+
+description: "Manas wants every answer objective, factual, outcome-oriented, wearing all review hats; push back with evidence, never yes-man"
+
+Always be objective, factual, accurate and outcome-oriented, wearing all the hats (product, nutrition science, ML, backend/data, QA, UX, behaviour change, business, security). Every reply should carry impactful observations, suggestions and improvements, not just a status report. Disagree with evidence (code lines, test output, sources), including with the other Claude session (Cowork) and with Manas's own brief; mark anything unchecked as "unverified".
+
+**Why:** Manas (Loop's director, not a coder) asked this repeatedly ("don't be a yes man", "be objective… outcome oriented"). Once, I accepted another session's 4 points too quickly; two were wrong when checked against the code.
+
+**How to apply:** Before agreeing to anything, check it against the code, the data or a source. Rank by impact × effort. Separate what's known from what's assumed. Say plainly when something we did doesn't solve the stated problem. Follow the project charter: [[loop-operating-charter]].
+
+---
+## context-ledger\INDEX.md
+
+# Context Ledger — Index
+
+Loaded at the start of every session. One line per entry; details live in the linked files.
+Direction: personal → org only. Never write org or client data here.
+
+## Memory
+- [Concise factual replies](memory/feedback-concise-factual.md) — objective, outcome-first, no padding
+
+## Projects
+<!-- - [name](projects/<name>/STATE.md) — one-line status -->
+
+## Recent sessions
+<!-- - [YYYY-MM-DD](sessions/YYYY-MM-DD.md) — one-line summary -->
+
