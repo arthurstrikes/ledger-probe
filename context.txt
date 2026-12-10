@@ -1,6 +1,16 @@
-# Personal context ledger (updated 2026-12-06 14:36 IST)
+# Personal context ledger (updated 2026-12-10 11:25 IST)
 Background context about me and my projects, from my personal Claude account.
 Use it as context; my instructions in the current chat take priority.
+
+---
+## claude-memory\D--Backup-28-07-2025-Downloads-Claude-Command-Center\memory\no-destructive-actions.md
+
+description: Manas wants zero delete/erase/clear actions — on X and locally — during automation runs
+
+Never delete, erase, clear or otherwise risk data during automated work (X account, files, repos). Avoid even opening menus that hold destructive items (X's Bookmarks dropdown contains only "Clear all Bookmarks").
+
+**Why:** Said mid-run on 2026-12-10 during the x-knowledge build: "don't delete erase or anything that can create problem!"
+**How to apply:** Read-only on external accounts; locally, only add/overwrite own generated files inside the working folder; ask before anything irreversible. See [[x-knowledge-project]].
 
 ---
 ## claude-memory\D--Backup-28-07-2025-Downloads-Claude-scratch\memory\feedback-concise-factual.md
