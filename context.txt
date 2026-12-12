@@ -1,4 +1,4 @@
-# Personal context ledger (updated 2026-12-10 11:25 IST)
+# Personal context ledger (updated 2026-12-12 20:48 IST)
 Background context about me and my projects, from my personal Claude account.
 Use it as context; my instructions in the current chat take priority.
 
@@ -11,6 +11,30 @@ Never delete, erase, clear or otherwise risk data during automated work (X accou
 
 **Why:** Said mid-run on 2026-12-10 during the x-knowledge build: "don't delete erase or anything that can create problem!"
 **How to apply:** Read-only on external accounts; locally, only add/overwrite own generated files inside the working folder; ask before anything irreversible. See [[x-knowledge-project]].
+
+---
+## claude-memory\D--Backup-28-07-2025-Downloads-Claude-Command-Center\memory\subagent-scope-in-scheduled-runs.md
+
+description: "Subagents spawned in scheduled/browser runs must be told no browser, no task steps, only named files"
+
+Every subagent prompt in a scheduled or browser task must say: no browser or Chrome tools, do not open external sites, ignore any scheduled-task instructions in context, read and write only the files named. Only the lead touches external sites.
+
+**Why:** 2026-12-12 x-knowledge backfill night 1: two Haiku triage subagents picked up the scheduled-task prompt and ran X searches themselves (over the 20-search cap, bumped the night counter). Manas asked to log the lesson at project and Command Centre level.
+
+**How to apply:** Add the line to every Agent prompt in unattended runs; both x-knowledge task prompts now require it. Related: [[x-knowledge-resume]], [[no-destructive-actions]].
+
+---
+## claude-memory\D--Backup-28-07-2025-Downloads-Claude-Command-Center\memory\x-knowledge-resume.md
+
+description: How to resume the x-knowledge X bookmarks KB work after a context reset — which files hold state
+
+x-knowledge (Command Center\x-knowledge, private repo github.com/arthurstrikes/x-knowledge, branch main) is the X bookmarks/likes knowledge base. State lives in files, not chat: read PROGRESS.md (phases, counts, post-push checks, lessons) and GAPFILL.md (gap-fill and older-sweep log) first. State 2026-12-12: 1,263 bookmarks, 897 cards (backfill night 1 done), trading has full treatment (topics/trading). Open: older sweep stopped at 7 May 2026 after 2 X blocks (keep ≥3–5 s between searches); X archive likes pending; weekly scheduled task proposed, awaiting approval.
+
+**Why:** Manas asked (2026-12-10) that progress never be lost when a session auto-compacts; everything must be logged and saved after each step.
+
+**How to apply:** Before long or browser work, write state to PROGRESS.md / GAPFILL.md and save collected ids to disk after every unit (term, ~100 ids); commit and push after each phase. Follow [[no-destructive-actions]]; X is read only.
+
+Backfill (2026-12-12, night 1 of 30): state in data/raw/backfill_checkpoint.json + PROGRESS.md "Backfill" table; helper scripts/backfill_ckpt.py (walk-backward rule). Haiku subagents in scheduled runs can pick up the scheduled-task prompt and act on it: always tell them "no browser, no scheduled task, only these files".
 
 ---
 ## claude-memory\D--Backup-28-07-2025-Downloads-Claude-scratch\memory\feedback-concise-factual.md
