@@ -1,4 +1,4 @@
-# Personal context ledger (updated 2026-12-12 21:30 IST)
+# Personal context ledger (updated 2026-12-13 10:43 IST)
 Background context about me and my projects, from my personal Claude account.
 Use it as context; my instructions in the current chat take priority.
 
@@ -28,13 +28,15 @@ Every subagent prompt in a scheduled or browser task must say: no browser or Chr
 
 description: How to resume the x-knowledge X bookmarks KB work after a context reset — which files hold state
 
-x-knowledge (Command Center\x-knowledge, private repo github.com/arthurstrikes/x-knowledge, branch main) is the X bookmarks/likes knowledge base. State lives in files, not chat: read PROGRESS.md (phases, counts, post-push checks, lessons) and GAPFILL.md (gap-fill and older-sweep log) first. State 2026-12-12: 1,263 bookmarks, 897 cards (backfill night 1 done), trading has full treatment (topics/trading). Open: older sweep stopped at 7 May 2026 after 2 X blocks (keep ≥3–5 s between searches); X archive likes pending; weekly scheduled task proposed, awaiting approval.
+x-knowledge (Command Center\x-knowledge, private repo github.com/arthurstrikes/x-knowledge, branch main) is the X bookmarks/likes knowledge base. State lives in files, not chat: read PROGRESS.md (phases, counts, post-push checks, lessons) and GAPFILL.md (gap-fill and older-sweep log) first. State 2026-12-12: 1,263 bookmarks, 897 cards (backfill night 1 done), trading has full treatment (topics/trading). Open: older sweep stopped at 7 May 2026 after 2 X blocks (keep ≥3–5 s between searches); X archive likes pending; tasks x-knowledge-weekly (Sun 09:47) and x-knowledge-backfill (nightly 22:43, max 30 nights) both run on Opus lead + Haiku triage; backfill guards (once per date, skip Sunday before 12:00) live in repo CLAUDE.md since 13 Dec 2026.
 
 **Why:** Manas asked (2026-12-10) that progress never be lost when a session auto-compacts; everything must be logged and saved after each step.
 
 **How to apply:** Before long or browser work, write state to PROGRESS.md / GAPFILL.md and save collected ids to disk after every unit (term, ~100 ids); commit and push after each phase. Follow [[no-destructive-actions]]; X is read only.
 
 Backfill (2026-12-12, night 1 of 30): state in data/raw/backfill_checkpoint.json + PROGRESS.md "Backfill" table; helper scripts/backfill_ckpt.py (walk-backward rule). Haiku subagents in scheduled runs can pick up the scheduled-task prompt and act on it: always tell them "no browser, no scheduled task, only these files".
+
+Handoff 2026-12-13 (Sun): session 1 closed. Resume from x-knowledge/SESSION_REVIEW.md top entry (decisions with reasons, lessons, state, restart prompt) + PROGRESS.md + HEARTBEAT.md (one row per backfill run). Do not edit backfill_checkpoint.json / backfill_seen_ids.txt while a backfill run shows "running".
 
 ---
 ## claude-memory\D--Backup-28-07-2025-Downloads-Claude-scratch\memory\feedback-concise-factual.md
