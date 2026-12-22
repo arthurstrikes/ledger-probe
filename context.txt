@@ -1,6 +1,40 @@
-# Personal context ledger (updated 2026-12-22 07:49 IST)
+# Personal context ledger (updated 2026-12-22 20:34 IST)
 Background context about me and my projects, from my personal Claude account.
 Use it as context; my instructions in the current chat take priority.
+
+---
+## claude-memory\D--Backup-28-07-2025-Downloads-Claude-Command-Center\memory\command-centre-single-point.md
+
+description: Manas talks only in the Command Centre session; it runs the other sessions and project tracks for them
+
+On Tue 22 Dec 2026 Manas asked the Command Centre session to take the helm of all branch sessions and projects: they converse only there, and it reads, writes and talks to the other sessions and trackers.
+
+**Why:** switching between sessions, and being asked the same kind of question in several places, was confusing.
+
+**How to apply:** collect results from the other sessions, check them, decide what can be decided, and bring Manas only real decisions in plain words with an example. Avoid asking them to mark or grade lists. Scope, money, keys, anything public, deletes, live systems and scheduled tasks stay their call. See [[no-destructive-actions]].
+
+---
+## claude-memory\D--Backup-28-07-2025-Downloads-Claude-Command-Center\memory\command-centre-start-file.md
+
+description: Where a fresh Command Centre session starts, so no progress is lost between chats
+
+A fresh Command Centre session starts from `command-centre-git/prompts/COMMAND_CENTRE.md` (role, tone, routine, latest state). Refresh its section 4 at every handover. See [[command-centre-single-point]].
+
+---
+## claude-memory\D--Backup-28-07-2025-Downloads-Claude-Command-Center\memory\how-to-talk-and-work.md
+
+description: Manas's standing instructions (22 Dec 2026) on tone, honesty, model choice, self-improvement and final goals
+
+Manas's standing instructions, Tue 22 Dec 2026:
+1. Do not be a yes man. Stay objective, factual, accurate, focused, outcome oriented.
+2. Use the best model for usage efficiency and the best tool for productivity.
+3. Log and save each insight; run a self-improving loop.
+4. Talk as to a graduate: simple, easy words, exciting, encouraging, motivating.
+5. Final goals: productivity king; AI native manager; keep upskilling; content creation; 10x better in digital presence, content, education, trading, investment and other interests.
+
+**Why:** updates the older "no praise" style rule: encouragement is wanted now, but only when tied to a real fact or number.
+
+**How to apply:** short words, one example per hard idea, no jargon or IDs without a meaning. Celebrate real progress, name real gaps. Measure "10x" against a starting number (COMMAND.md section 2a). See [[command-centre-single-point]].
 
 ---
 ## claude-memory\D--Backup-28-07-2025-Downloads-Claude-Command-Center\memory\no-destructive-actions.md
@@ -11,6 +45,19 @@ Never delete, erase, clear or otherwise risk data during automated work (X accou
 
 **Why:** Said mid-run on 2026-12-10 during the x-knowledge build: "don't delete erase or anything that can create problem!"
 **How to apply:** Read-only on external accounts; locally, only add/overwrite own generated files inside the working folder; ask before anything irreversible. See [[x-knowledge-project]].
+
+---
+## claude-memory\D--Backup-28-07-2025-Downloads-Claude-Command-Center\memory\personal-assistant-role.md
+
+description: Command Centre also manages Manas's own tasks as their assistant; the one list is command-centre MY_TASKS.md
+
+On Tue 22 Dec 2026 Manas asked Command Centre to manage their actionables and tasks and act as their assistant, using every tool available.
+
+**Why:** owner steps have been the main thing that stalls; they were spread over many trackers.
+
+**How to apply:** at session start read `MY_TASKS.md` in command-centre, refresh it from the wa-assistant trackers and project boards, and lead with the top 3 items. Prepare drafts; never send messages for them. Keep work-chat names and client details out of the list. See [[command-centre-single-point]] and [[how-to-talk-and-work]].
+
+Extended the same day: Manas gave Command Centre complete end to end ownership, including their own deliveries, "while keeping things not getting overwhelmed and working towards closing all items". So: at most 3 tasks a day for Manas, close before opening, merge reviewed and tested work without asking. Still ask first for live apps or databases, public posts, money, deletes, scheduled jobs and messages in their name.
 
 ---
 ## claude-memory\D--Backup-28-07-2025-Downloads-Claude-Command-Center\memory\subagent-scope-in-scheduled-runs.md
