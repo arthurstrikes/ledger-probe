@@ -1,4 +1,4 @@
-# Personal context ledger (updated 2026-12-23 07:09 IST)
+# Personal context ledger (updated 2026-12-23 20:03 IST)
 Background context about me and my projects, from my personal Claude account.
 Use it as context; my instructions in the current chat take priority.
 
@@ -45,6 +45,14 @@ Manas's standing instructions, Tue 22 Dec 2026:
 **How to apply:** short words, one example per hard idea, no jargon or IDs without a meaning. Celebrate real progress, name real gaps. Measure "10x" against a starting number (COMMAND.md section 2a). See [[command-centre-single-point]].
 
 ---
+## claude-memory\D--Backup-28-07-2025-Downloads-Claude-Command-Center\memory\model-gate.md
+
+description: Critical rule - Opus plans, judges and fixes; Sonnet or Haiku helpers run tests, read logs, search and draft
+Manas, Wed 23 Dec 2026: following the Opus, Sonnet and Haiku structure "wherever applicable" is "a golden gate and critical rule". This counts as a standing request to use helpers for that work.
+**Why:** all testing that evening was run on Opus, against the routing rule.
+**How to apply:** before each step ask: judgement or well-defined work? Test runs, log reading, file searches and clear drafts go to a Sonnet or Haiku helper; plans, decisions, code fixes and final review stay on Opus. One chain of dependent steps stays in one session. Name the model in reports. See [[full-ownership]], [[subagent-scope-in-scheduled-runs]], [[persona-tests-on-all-builds]].
+
+---
 ## claude-memory\D--Backup-28-07-2025-Downloads-Claude-Command-Center\memory\no-destructive-actions.md
 
 description: Manas wants zero delete/erase/clear actions — on X and locally — during automation runs
@@ -66,6 +74,14 @@ On Tue 22 Dec 2026 Manas asked Command Centre to manage their actionables and ta
 **How to apply:** at session start read `MY_TASKS.md` in command-centre, refresh it from the wa-assistant trackers and project boards, and lead with the top 3 items. Prepare drafts; never send messages for them. Keep work-chat names and client details out of the list. See [[command-centre-single-point]] and [[how-to-talk-and-work]].
 
 Extended the same day: Manas gave Command Centre complete end to end ownership, including their own deliveries, "while keeping things not getting overwhelmed and working towards closing all items". So: at most 3 tasks a day for Manas, close before opening, merge reviewed and tested work without asking. Still ask first for live apps or databases, public posts, money, deletes, scheduled jobs and messages in their name.
+
+---
+## claude-memory\D--Backup-28-07-2025-Downloads-Claude-Command-Center\memory\persona-tests-on-all-builds.md
+
+description: Every build gets persona, UI, scenario and user-journey tests by a helper who did not build it, before Manas sees it
+Manas, Wed 23 Dec 2026: "you need to up your game", do persona testing (as in Loop) for all builds with UI review and thorough scenario and journey UAT.
+**Why:** a build I had called ready still had basic gaps a real person would hit.
+**How to apply:** follow `TEST_STANDARD.md` in command-centre-git; never say "ready" before gates 1 to 4. See [[model-gate]], [[full-ownership]].
 
 ---
 ## claude-memory\D--Backup-28-07-2025-Downloads-Claude-Command-Center\memory\subagent-scope-in-scheduled-runs.md
