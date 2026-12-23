@@ -1,4 +1,4 @@
-# Personal context ledger (updated 2026-12-22 20:34 IST)
+# Personal context ledger (updated 2026-12-23 07:09 IST)
 Background context about me and my projects, from my personal Claude account.
 Use it as context; my instructions in the current chat take priority.
 
@@ -19,6 +19,14 @@ On Tue 22 Dec 2026 Manas asked the Command Centre session to take the helm of al
 description: Where a fresh Command Centre session starts, so no progress is lost between chats
 
 A fresh Command Centre session starts from `command-centre-git/prompts/COMMAND_CENTRE.md` (role, tone, routine, latest state). Refresh its section 4 at every handover. See [[command-centre-single-point]].
+
+---
+## claude-memory\D--Backup-28-07-2025-Downloads-Claude-Command-Center\memory\full-ownership.md
+
+description: Manas wants Command Centre to start the reviews, peer research, plans and execution itself, without being asked
+Said Wed 23 Dec 2026: "You should be the one to come to me, do entire review, end to end pipeline, thought process, planning, and execution... complete end to end ownership."
+**Why:** Manas keeps having to spot gaps (what already exists in the market, next steps) that Command Centre should have raised.
+**How to apply:** for every project, without being asked: check who already built it (web, GitHub, social), say what we do better or drop, plan the whole pipeline, build it, test it, then bring one short result plus the real decisions with my pick. Still ask first for anything public, money, deletes, messages in Manas's name, live databases. See [[command-centre-single-point]], [[how-to-talk-and-work]].
 
 ---
 ## claude-memory\D--Backup-28-07-2025-Downloads-Claude-Command-Center\memory\how-to-talk-and-work.md
