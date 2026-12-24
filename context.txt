@@ -1,4 +1,4 @@
-# Personal context ledger (updated 2026-12-23 20:24 IST)
+# Personal context ledger (updated 2026-12-24 22:24 IST)
 Background context about me and my projects, from my personal Claude account.
 Use it as context; my instructions in the current chat take priority.
 
@@ -61,6 +61,15 @@ Never delete, erase, clear or otherwise risk data during automated work (X accou
 
 **Why:** Said mid-run on 2026-12-10 during the x-knowledge build: "don't delete erase or anything that can create problem!"
 **How to apply:** Read-only on external accounts; locally, only add/overwrite own generated files inside the working folder; ask before anything irreversible. See [[x-knowledge-project]].
+
+---
+## claude-memory\D--Backup-28-07-2025-Downloads-Claude-Command-Center\memory\no-flat-shape-art.md
+
+description: Manas rejects flat vector shapes (cut-out hills, plain circle sun) as "AI shape slop"; artwork needs light, depth and grade
+Never give Manas flat vector artwork: cut-out triangles, plain circles, single-colour layers. Wed 23 Dec 2026, on the Neral preview card: "previous background grade and shade was better, current one is ai shape slop", "looking flat and screams basic AI".
+
+**Why:** flat shapes read as basic AI output and cheapen an otherwise good page.
+**How to apply:** build scenes with a graded sky, light falloff, haze between layers, texture and grain (method: private-notes/neral_card_dusk.py). Look at the picture critically before showing it. Applies to videos too, see [[how-to-talk-and-work]] and [[persona-tests-on-all-builds]].
 
 ---
 ## claude-memory\D--Backup-28-07-2025-Downloads-Claude-Command-Center\memory\personal-assistant-role.md
