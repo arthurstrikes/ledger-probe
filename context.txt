@@ -1,4 +1,4 @@
-# Personal context ledger (updated 2026-12-25 08:56 IST)
+# Personal context ledger (updated 2026-12-25 09:24 IST)
 Background context about me and my projects, from my personal Claude account.
 Use it as context; my instructions in the current chat take priority.
 
@@ -102,6 +102,18 @@ Every subagent prompt in a scheduled or browser task must say: no browser or Chr
 **Why:** 2026-12-12 x-knowledge backfill night 1: two Haiku triage subagents picked up the scheduled-task prompt and ran X searches themselves (over the 20-search cap, bumped the night counter). Manas asked to log the lesson at project and Command Centre level.
 
 **How to apply:** Add the line to every Agent prompt in unattended runs; both x-knowledge task prompts now require it. Related: [[x-knowledge-resume]], [[no-destructive-actions]].
+
+---
+## claude-memory\D--Backup-28-07-2025-Downloads-Claude-Command-Center\memory\wa-shelf-loader.md
+
+description: WhatsApp learnings auto-load into the Second Brain via an add-only pass; code is on an unmerged branch
+
+Since Thu 24 Dec 2026 the wa-assistant nightly task loads learnings with `second-brain-go-live/6_load_wa.ps1` (add-only pass, chosen so the Supabase secret key is never stored). Never open or print the pass file.
+
+The code is on social-kb-engine branch `code/wa-add-only-pass`, not merged. Its SQL header numbers (0009, 0010) clash with migrations on other branches.
+
+**Why:** a merge would otherwise collide, and no nightly load had run yet when this was written.
+**How to apply:** session log is in wa-assistant/SESSION_REVIEW.md; renumber before merging.
 
 ---
 ## claude-memory\D--Backup-28-07-2025-Downloads-Claude-Command-Center\memory\x-knowledge-resume.md
